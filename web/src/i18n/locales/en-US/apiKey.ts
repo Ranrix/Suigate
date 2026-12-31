@@ -1,0 +1,50 @@
+export default {
+  apiKey: {
+    add: 'New API Key',
+    search: {
+      tenant: 'Tenant',
+      tenantPlaceholder: 'All tenants',
+      label: 'Label',
+      labelPlaceholder: 'Enter label',
+      status: 'Status',
+    },
+    table: {
+      key: 'Key Identifier',
+      keyHint: 'For security, the plaintext key is shown only once at creation. Only its hash identifier appears here.',
+      tenant: 'Tenant',
+      label: 'Label',
+      status: 'Status',
+      createdAt: 'Created At',
+      revokedAt: 'Revoked At',
+      actions: 'Actions',
+      revoke: 'Revoke',
+    },
+    dialog: {
+      createTitle: 'Create API Key',
+      tenant: 'Tenant',
+      tenantPlaceholder: 'Select a tenant',
+      label: 'Label',
+      labelPlaceholder: 'e.g. Production - Default',
+    },
+    reveal: {
+      title: 'API Key Created',
+      warning: 'Copy and store this key securely now. You will not be able to view the full key again after closing this dialog.',
+      saved: 'I have saved it — Close',
+    },
+    validation: {
+      tenantRequired: 'Select a tenant',
+    },
+    messages: {
+      listFailed: 'Failed to load API keys',
+      tenantNotFound: 'The selected tenant does not exist',
+      createFailed: 'Failed to create API key',
+      revokeConfirm: 'Revoke the API key labeled “{label}”? Callers will lose access immediately.',
+      revokeSuccess: 'API key revoked',
+      alreadyRevoked: 'This key is already revoked. Refreshing the list.',
+      keyNotFound: 'This key does not exist. Refreshing the list.',
+      revokeFailed: 'Failed to revoke API key',
+      deleteConfirm: 'Permanently delete the revoked key record labeled “{label}”? This action cannot be undone.',
+      deleteFailed: 'Failed to delete API key',
+    },
+  },
+}

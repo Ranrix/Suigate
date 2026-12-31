@@ -1,0 +1,21 @@
+/* Compatibility aliases used by the current Dashboard while it awaits its
+   dedicated page pass. All values resolve from the shared semantic palette. */
+:root {
+  --bg-page: var(--sui-bg-canvas);
+  --bg-panel: var(--sui-bg-surface);
+  --bg-panel-raised: var(--sui-bg-subtle);
+  --border: var(--sui-border);
+  --border-strong: var(--sui-border-strong);
+  --text-primary: var(--sui-text-primary);
+  --text-secondary: var(--sui-text-muted);
+  --text-muted: var(--sui-text-disabled);
+  --status-ok: var(--sui-success);
+  --status-ok-dim: var(--sui-success-bg);
+  --status-warn: var(--sui-warning);
+  --status-warn-dim: var(--sui-warning-bg);
+  --status-crit: var(--sui-danger);
+  --status-crit-dim: var(--sui-danger-bg);
+  --copper: var(--sui-primary);
+  --font-sans: var(--sui-font-sans);
+  --font-mono: var(--sui-font-mono);
+}

@@ -1,0 +1,32 @@
+export default {
+  auth: {
+    brandSubtitle: '管理控制台',
+    badge: '智能工作空间',
+    welcome: '欢迎回来',
+    intro: '统一管理您的系统资源、数据分析，高效掌控全局。',
+    platformLabel: 'Suigate 平台能力',
+    flow: {
+      ingress: { step: '01 / INGRESS', title: '统一接入', description: '兼容 OpenAI API' },
+      routing: { step: '02 / ROUTING', title: '智能路由', description: '管理模型与 Provider' },
+      governance: { step: '03 / GOVERNANCE', title: '用量治理', description: '租户、密钥与配额' },
+    },
+    form: {
+      title: '密码登录',
+      subtitle: '请输入您的账号和密码继续访问系统',
+      usernamePlaceholder: '请输入账号',
+      passwordPlaceholder: '请输入密码',
+      captchaPlaceholder: '请输入验证码',
+      captchaRefresh: '点击刷新验证码',
+      captchaLoading: '加载中...',
+      remember: '记住账号',
+      forgot: '忘记密码？',
+      submit: '登 录',
+      submitting: '登录中...',
+      encrypted: '已启用安全加密传输通道',
+      validationRequired: '请填写用户名、密码和验证码',
+      success: '登录成功！',
+      failed: '登录失败，请重试',
+      forgotMessage: '请联系管理员重置密码',
+    },
+  },
+}

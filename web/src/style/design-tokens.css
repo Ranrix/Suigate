@@ -1,0 +1,256 @@
+:root {
+  color-scheme: light;
+
+  /* Suigate semantic design tokens: Light */
+  --sui-bg-canvas: #f7f8fa;
+  --sui-bg-surface: #ffffff;
+  --sui-bg-subtle: #f2f4f7;
+  --sui-bg-selected: #eef2ff;
+  --sui-text-primary: #101828;
+  --sui-text-secondary: #475467;
+  --sui-text-muted: #667085;
+  --sui-text-disabled: #98a2b3;
+  --sui-border: #eaecf0;
+  --sui-border-strong: #d0d5dd;
+  --sui-primary: #4f46e5;
+  --sui-primary-hover: #4338ca;
+  --sui-primary-soft: #eef2ff;
+  --sui-success: #067647;
+  --sui-success-bg: #ecfdf3;
+  --sui-warning: #b54708;
+  --sui-warning-bg: #fffaeb;
+  --sui-danger: #b42318;
+  --sui-danger-bg: #fef3f2;
+  --sui-info: #344054;
+
+  --sui-font-sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+    "Microsoft YaHei", sans-serif;
+  --sui-font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --sui-space-1: 4px;
+  --sui-space-2: 8px;
+  --sui-space-3: 12px;
+  --sui-space-4: 16px;
+  --sui-space-6: 24px;
+  --sui-space-8: 32px;
+  --sui-radius-control: 6px;
+  --sui-radius-card: 10px;
+  --sui-radius-dialog: 12px;
+  --sui-shadow-menu: 0 6px 20px rgb(16 24 40 / 10%);
+  --sui-shadow-dialog: 0 16px 48px rgb(16 24 40 / 18%);
+  --sui-motion-fast: 140ms;
+  --sui-motion-base: 180ms;
+  --sui-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+
+  /* Map Element Plus primitives to the approved Suigate semantics. */
+  --el-color-primary: var(--sui-primary);
+  --el-color-primary-light-3: #818cf8;
+  --el-color-primary-light-5: #a5b4fc;
+  --el-color-primary-light-7: #c7d2fe;
+  --el-color-primary-light-8: #e0e7ff;
+  --el-color-primary-light-9: var(--sui-primary-soft);
+  --el-color-primary-dark-2: var(--sui-primary-hover);
+  --el-color-success: var(--sui-success);
+  --el-color-success-light-9: var(--sui-success-bg);
+  --el-color-warning: var(--sui-warning);
+  --el-color-warning-light-9: var(--sui-warning-bg);
+  --el-color-danger: var(--sui-danger);
+  --el-color-danger-light-9: var(--sui-danger-bg);
+  --el-color-info: var(--sui-info);
+  --el-color-info-light-9: var(--sui-bg-subtle);
+  --el-bg-color: var(--sui-bg-surface);
+  --el-bg-color-page: var(--sui-bg-canvas);
+  --el-bg-color-overlay: var(--sui-bg-surface);
+  --el-text-color-primary: var(--sui-text-primary);
+  --el-text-color-regular: var(--sui-text-secondary);
+  --el-text-color-secondary: var(--sui-text-muted);
+  --el-text-color-placeholder: var(--sui-text-muted);
+  --el-border-color: var(--sui-border-strong);
+  --el-border-color-light: var(--sui-border);
+  --el-border-color-lighter: var(--sui-border);
+  --el-fill-color: var(--sui-bg-subtle);
+  --el-fill-color-light: var(--sui-bg-subtle);
+  --el-fill-color-lighter: #f9fafb;
+  --el-fill-color-blank: var(--sui-bg-surface);
+  --el-mask-color: rgb(16 24 40 / 46%);
+  --el-border-radius-base: var(--sui-radius-control);
+  --el-border-radius-small: 4px;
+  --el-border-radius-round: 999px;
+  --el-box-shadow-light: var(--sui-shadow-menu);
+
+  --el-table-bg-color: var(--sui-bg-surface);
+  --el-table-tr-bg-color: var(--sui-bg-surface);
+  --el-table-header-bg-color: var(--sui-bg-subtle);
+  --el-table-row-hover-bg-color: #f8f9fc;
+  --el-table-border-color: var(--sui-border);
+  --el-table-text-color: var(--sui-text-secondary);
+  --el-table-header-text-color: var(--sui-text-secondary);
+
+  --el-disabled-bg-color: var(--sui-bg-subtle);
+  --el-disabled-text-color: var(--sui-text-muted);
+  --el-disabled-border-color: var(--sui-border);
+}
+
+html.dark {
+  color-scheme: dark;
+
+  /* Suigate semantic design tokens: Dark */
+  --sui-bg-canvas: #0b0d12;
+  --sui-bg-surface: #12161f;
+  --sui-bg-subtle: #191f2a;
+  --sui-bg-selected: #20233d;
+  --sui-text-primary: #f2f4f7;
+  --sui-text-secondary: #d0d5dd;
+  --sui-text-muted: #98a2b3;
+  --sui-text-disabled: #667085;
+  --sui-border: #252b37;
+  --sui-border-strong: #3a4352;
+  --sui-primary: #818cf8;
+  --sui-primary-hover: #a5b4fc;
+  --sui-primary-soft: #20233d;
+  --sui-success: #6ce9a6;
+  --sui-success-bg: #102a20;
+  --sui-warning: #fec84b;
+  --sui-warning-bg: #2d2413;
+  --sui-danger: #fda29b;
+  --sui-danger-bg: #321b1b;
+  --sui-info: #d0d5dd;
+
+  --el-color-primary: var(--sui-primary);
+  --el-color-primary-light-3: #a5b4fc;
+  --el-color-primary-light-5: #c7d2fe;
+  --el-color-primary-light-7: #e0e7ff;
+  --el-color-primary-light-8: #eef2ff;
+  --el-color-primary-light-9: #20233d;
+  --el-color-primary-dark-2: #6366f1;
+  --el-color-success: var(--sui-success);
+  --el-color-success-light-9: var(--sui-success-bg);
+  --el-color-warning: var(--sui-warning);
+  --el-color-warning-light-9: var(--sui-warning-bg);
+  --el-color-danger: var(--sui-danger);
+  --el-color-danger-light-9: var(--sui-danger-bg);
+  --el-color-info: var(--sui-info);
+  --el-color-info-light-9: var(--sui-bg-subtle);
+  --el-bg-color: var(--sui-bg-surface);
+  --el-bg-color-page: var(--sui-bg-canvas);
+  --el-bg-color-overlay: var(--sui-bg-surface);
+  --el-text-color-primary: var(--sui-text-primary);
+  --el-text-color-regular: var(--sui-text-secondary);
+  --el-text-color-secondary: var(--sui-text-muted);
+  --el-text-color-placeholder: var(--sui-text-muted);
+  --el-border-color: var(--sui-border-strong);
+  --el-border-color-light: var(--sui-border);
+  --el-border-color-lighter: var(--sui-border);
+  --el-fill-color: var(--sui-bg-subtle);
+  --el-fill-color-light: var(--sui-bg-subtle);
+  --el-fill-color-lighter: #151a24;
+  --el-fill-color-blank: var(--sui-bg-surface);
+  --el-mask-color: rgb(0 0 0 / 62%);
+  --el-box-shadow-light: 0 6px 20px rgb(0 0 0 / 28%);
+
+  --el-table-bg-color: var(--sui-bg-surface);
+  --el-table-tr-bg-color: var(--sui-bg-surface);
+  --el-table-header-bg-color: var(--sui-bg-subtle);
+  --el-table-row-hover-bg-color: #171d28;
+  --el-table-border-color: var(--sui-border);
+  --el-table-text-color: var(--sui-text-secondary);
+  --el-table-header-text-color: var(--sui-text-secondary);
+
+  --el-disabled-bg-color: var(--sui-bg-subtle);
+  --el-disabled-text-color: var(--sui-text-muted);
+  --el-disabled-border-color: var(--sui-border);
+}
+
+body {
+  color: var(--sui-text-primary);
+  background: var(--sui-bg-canvas);
+  font-family: var(--sui-font-sans);
+  transition: color var(--sui-motion-base) var(--sui-ease-standard),
+    background-color var(--sui-motion-base) var(--sui-ease-standard);
+}
+
+/* Shared Element Plus component baseline. Keep component-specific geometry in
+   page/layout styles; these rules only establish tokens and interaction states. */
+.el-button {
+  font-weight: 500;
+  transition: color var(--sui-motion-fast) var(--sui-ease-standard),
+    background-color var(--sui-motion-fast) var(--sui-ease-standard),
+    border-color var(--sui-motion-fast) var(--sui-ease-standard),
+    box-shadow var(--sui-motion-fast) var(--sui-ease-standard);
+}
+
+.el-button--primary {
+  --el-button-bg-color: var(--sui-primary);
+  --el-button-border-color: var(--sui-primary);
+  --el-button-hover-bg-color: var(--sui-primary-hover);
+  --el-button-hover-border-color: var(--sui-primary-hover);
+  --el-button-active-bg-color: var(--sui-primary-hover);
+  --el-button-active-border-color: var(--sui-primary-hover);
+}
+
+.el-input__wrapper,
+.el-select__wrapper,
+.el-textarea__inner {
+  transition: box-shadow var(--sui-motion-fast) var(--sui-ease-standard),
+    border-color var(--sui-motion-fast) var(--sui-ease-standard),
+    background-color var(--sui-motion-fast) var(--sui-ease-standard);
+}
+
+.el-input__wrapper,
+.el-select__wrapper {
+  min-height: 36px;
+}
+
+.el-table {
+  --el-table-current-row-bg-color: var(--sui-bg-selected);
+}
+
+.el-table th.el-table__cell {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.el-table--striped .el-table__body tr.el-table__row--striped td.el-table__cell {
+  background-color: var(--sui-bg-surface);
+}
+
+.el-card,
+.el-dialog,
+.el-drawer,
+.el-message-box {
+  border-radius: var(--sui-radius-card);
+}
+
+.el-dialog,
+.el-message-box {
+  border-radius: var(--sui-radius-dialog);
+  box-shadow: var(--sui-shadow-dialog);
+}
+
+.el-tag {
+  border-radius: 5px;
+  font-weight: 500;
+}
+
+.el-button:focus-visible,
+.el-input__wrapper:focus-within,
+.el-select__wrapper.is-focused,
+.el-textarea__inner:focus,
+.el-checkbox__input:focus-visible .el-checkbox__inner,
+.el-switch:focus-visible .el-switch__core,
+.el-dropdown:focus-visible,
+.el-pagination button:focus-visible,
+.el-pagination .el-pager li:focus-visible {
+  outline: 2px solid var(--sui-primary);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

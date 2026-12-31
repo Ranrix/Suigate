@@ -1,0 +1,50 @@
+export default {
+  apiKey: {
+    add: '新增 API Key',
+    search: {
+      tenant: '租户',
+      tenantPlaceholder: '全部租户',
+      label: '标签',
+      labelPlaceholder: '请输入标签',
+      status: '状态',
+    },
+    table: {
+      key: 'Key 标识',
+      keyHint: '出于安全考虑，明文 Key 仅在创建时展示一次，此处仅显示哈希标识',
+      tenant: '所属租户',
+      label: '标签',
+      status: '状态',
+      createdAt: '创建时间',
+      revokedAt: '吊销时间',
+      actions: '操作',
+      revoke: '吊销',
+    },
+    dialog: {
+      createTitle: '新建 API Key',
+      tenant: '所属租户',
+      tenantPlaceholder: '请选择租户',
+      label: '标签',
+      labelPlaceholder: '用于标识用途，例如：生产环境-默认',
+    },
+    reveal: {
+      title: 'API Key 创建成功',
+      warning: '请立即复制并妥善保存该 Key，关闭此窗口后将无法再次查看完整内容',
+      saved: '我已保存，关闭',
+    },
+    validation: {
+      tenantRequired: '请选择所属租户',
+    },
+    messages: {
+      listFailed: '查询 API Key 列表失败',
+      tenantNotFound: '所选租户不存在',
+      createFailed: '创建 API Key 失败',
+      revokeConfirm: '确认吊销标签为「{label}」的 API Key 吗？吊销后调用方将立即失效',
+      revokeSuccess: '吊销成功',
+      alreadyRevoked: '该 Key 已被吊销，正在刷新列表',
+      keyNotFound: '该 Key 不存在，正在刷新列表',
+      revokeFailed: '吊销 API Key 失败',
+      deleteConfirm: '确认永久删除标签为「{label}」的已吊销 Key 记录吗？此操作不可恢复',
+      deleteFailed: '删除 API Key 失败',
+    },
+  },
+}

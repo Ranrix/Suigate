@@ -1,0 +1,130 @@
+/* Shared resource-management page rhythm. Business controls remain in each view. */
+.list-page-bg {
+  min-width: 0;
+  min-height: 100%;
+  color: var(--sui-text-primary);
+  background: var(--sui-bg-canvas);
+}
+
+.list-page-bg > .page-header,
+.list-page > .page-header {
+  min-height: 52px;
+  margin-bottom: 4px;
+  padding: 0 2px;
+}
+
+.list-page-bg > .page-header > div .title,
+.list-page > .page-header > div .title {
+  color: var(--sui-text-primary);
+  font-size: 22px;
+  font-weight: 650;
+  letter-spacing: -0.025em;
+}
+
+.list-page-bg .title,
+.list-page .title {
+  color: var(--sui-text-primary);
+  font-size: 22px;
+  font-weight: 650;
+  letter-spacing: -0.025em;
+}
+
+.list-page-bg .search-panel.list-page-panel,
+.list-page .search-panel.list-page-panel {
+  gap: 14px;
+  flex-wrap: wrap;
+  border-radius: var(--sui-radius-card);
+}
+
+.list-page-bg .search-panel .search-left,
+.list-page .search-panel .search-left {
+  gap: 12px 18px;
+  flex-wrap: wrap;
+}
+
+.list-page-bg .search-panel .query-label,
+.list-page .search-panel .query-label {
+  color: var(--sui-text-secondary);
+  font-size: 13px;
+}
+
+.list-page-bg .table-wrapper.list-page-panel,
+.list-page .table-wrapper.list-page-panel {
+  min-height: 240px;
+  flex: 1 1 auto;
+  height: auto;
+  border-radius: var(--sui-radius-card);
+}
+
+.list-page-bg > .el-table {
+  min-height: 0;
+  flex: 1 1 auto;
+  border: 1px solid var(--sui-border);
+  border-radius: var(--sui-radius-card);
+}
+
+.list-page-bg code,
+.list-page code,
+.technical-value {
+  color: var(--sui-text-secondary);
+  font-family: var(--sui-font-mono);
+  font-size: 12px;
+}
+
+.list-page-bg .table-wrapper .table-content,
+.list-page .table-wrapper .table-content {
+  min-width: 0;
+  overflow: auto;
+}
+
+.list-page-bg .pagination.list-page-panel,
+.list-page .pagination.list-page-panel {
+  border-radius: var(--sui-radius-card);
+}
+
+.list-page-panel {
+  background: var(--sui-bg-surface);
+  border: 1px solid var(--sui-border);
+  border-radius: var(--sui-radius-card);
+}
+
+.list-page-panel:not(.pagination) {
+  box-shadow: none;
+}
+
+.list-page-title {
+  color: var(--sui-text-primary);
+}
+
+.list-page-label {
+  color: var(--sui-text-secondary);
+}
+
+.list-page-link {
+  color: var(--sui-primary);
+  cursor: pointer;
+  transition: color var(--sui-motion-fast) var(--sui-ease-standard);
+}
+
+.list-page-link:hover {
+  color: var(--sui-primary-hover);
+  text-decoration: underline;
+}
+
+.list-page-panel :is(.el-table, .el-table__inner-wrapper)::before {
+  background-color: var(--sui-border);
+}
+
+@media (max-width: 767px) {
+  .list-page-bg > .page-header,
+  .list-page > .page-header {
+    align-items: flex-start;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .list-page-bg .search-right,
+  .list-page .search-right {
+    flex-wrap: wrap;
+  }
+}

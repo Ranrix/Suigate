@@ -1,0 +1,32 @@
+export default {
+  auth: {
+    brandSubtitle: 'Admin Console',
+    badge: 'INTELLIGENT WORKSPACE',
+    welcome: 'Welcome Back',
+    intro: 'Manage system resources and analytics in one place, with full operational visibility.',
+    platformLabel: 'Suigate platform capabilities',
+    flow: {
+      ingress: { step: '01 / INGRESS', title: 'Unified Ingress', description: 'OpenAI-compatible API' },
+      routing: { step: '02 / ROUTING', title: 'Smart Routing', description: 'Manage models and providers' },
+      governance: { step: '03 / GOVERNANCE', title: 'Usage Governance', description: 'Tenants, keys, and quotas' },
+    },
+    form: {
+      title: 'Sign In with Password',
+      subtitle: 'Enter your account and password to continue',
+      usernamePlaceholder: 'Enter your account',
+      passwordPlaceholder: 'Enter your password',
+      captchaPlaceholder: 'Enter the verification code',
+      captchaRefresh: 'Click to refresh the code',
+      captchaLoading: 'Loading...',
+      remember: 'Remember username',
+      forgot: 'Forgot password?',
+      submit: 'Sign In',
+      submitting: 'Signing in...',
+      encrypted: 'Secure encrypted connection enabled',
+      validationRequired: 'Enter your username, password, and verification code',
+      success: 'Signed in successfully',
+      failed: 'Sign-in failed. Please try again.',
+      forgotMessage: 'Contact your administrator to reset your password.',
+    },
+  },
+}

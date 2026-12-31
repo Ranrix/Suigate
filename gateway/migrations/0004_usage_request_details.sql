@@ -1,0 +1,3 @@
+ALTER TABLE sui_usage_logs
+    ADD COLUMN IF NOT EXISTS request_path TEXT NOT NULL DEFAULT '',
+    ADD COLUMN IF NOT EXISTS error_message TEXT NOT NULL DEFAULT '';

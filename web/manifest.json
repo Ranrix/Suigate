@@ -1,0 +1,18 @@
+{
+    "lang": "en-us",
+    "name": "Suigate",
+    "short_name": "Suigate",
+    "description": "Suigate information management system.",
+    "start_url": "/",
+    "background_color": "#2f3d58",
+    "theme_color": "#2f3d58",
+    "orientation": "any",
+    "display": "standalone",
+    "icons": [
+        {
+            "src": "/system/icons.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        }
+    ]
+}
