@@ -51,32 +51,32 @@ The following screenshots are from the current Web console. Business metrics, te
 ### Dashboard
 
  <p align="center">
-  <img src="docs/screenshots/suigate-dashboard-en-light-v2.png" alt="dashboard-light" width="420">
+  <img src="docs/screenshots/suigate-dashboard-en-light-v2.png" alt="dashboard-light" width="90%">
 
-  <img src="docs/screenshots/suigate-dashboard-en-dark-v2.png" alt="dashboard-dark" width="420">
+  <img src="docs/screenshots/suigate-dashboard-en-dark-v2.png" alt="dashboard-dark" width="90%">
 </p>
 
 ### Screenshots
 
  <p align="center">
-  <img src="docs/screenshots/suigate-provider-en-light-v2.png" alt="dashboard-light" width="350">
+  <img src="docs/screenshots/suigate-provider-en-light-v2.png" alt="dashboard-light" width="380">
 
-  <img src="docs/screenshots/suigate-provider-en-dark-v2.png" alt="dashboard-dark" width="350">
+  <img src="docs/screenshots/suigate-provider-en-dark-v2.png" alt="dashboard-dark" width="380">
 </p>
  <p align="center">
-  <img src="docs/screenshots/suigate-models-en-light-v2.png" alt="dashboard-light" width="350">
+  <img src="docs/screenshots/suigate-models-en-light-v2.png" alt="dashboard-light" width="380">
 
-  <img src="docs/screenshots/suigate-models-en-dark-v2.png" alt="dashboard-dark" width="350">
+  <img src="docs/screenshots/suigate-models-en-dark-v2.png" alt="dashboard-dark" width="380">
 </p>
  <p align="center">
-  <img src="docs/screenshots/suigate-tenant-en-light-v2.png" alt="dashboard-light" width="350">
+  <img src="docs/screenshots/suigate-tenant-en-light-v2.png" alt="dashboard-light" width="380">
 
-  <img src="docs/screenshots/suigate-tenant-en-dark-v2.png" alt="dashboard-dark" width="350">
+  <img src="docs/screenshots/suigate-tenant-en-dark-v2.png" alt="dashboard-dark" width="380">
 </p>
  <p align="center">
-  <img src="docs/screenshots/suigate-usage-en-light-v2.png" alt="dashboard-light" width="350">
+  <img src="docs/screenshots/suigate-usage-en-light-v2.png" alt="dashboard-light" width="380">
 
-  <img src="docs/screenshots/suigate-usage-en-dark-v2.png" alt="dashboard-dark" width="350">
+  <img src="docs/screenshots/suigate-usage-en-dark-v2.png" alt="dashboard-dark" width="380">
 </p>
 
 ## Features
@@ -440,6 +440,12 @@ Suigate is released under the MIT License.
 
 Copyright (c) 2026 Suigate contributors.
 
+## Contact
+
+If you find this project useful or have suggestions, feel free to open an issue or submit a pull request.
+
+Email: ggfugg8@icloud.com
+
 ---
 
 <a id="简体中文"></a>
@@ -467,32 +473,32 @@ Suigate 适用于自建或混合模型集群，可以统一接入 Ollama、vLLM 
 ### 运营仪表盘
 
  <p align="center">
-  <img src="docs/screenshots/suigate-dashboard-light-v2.png" alt="dashboard-light" width="350">
+  <img src="docs/screenshots/suigate-dashboard-light-v2.png" alt="dashboard-light" width="90%">
 
-  <img src="docs/screenshots/suigate-dashboard-dark-v2.png" alt="dashboard-dark" width="350">
+  <img src="docs/screenshots/suigate-dashboard-dark-v2.png" alt="dashboard-dark" width="90%">
 </p>
 
 ### 内容界面
 
  <p align="center">
-  <img src="docs/screenshots/suigate-provider-light-v2.png" alt="dashboard-light" width="350">
+  <img src="docs/screenshots/suigate-provider-light-v2.png" alt="dashboard-light" width="380">
 
-  <img src="docs/screenshots/suigate-provider-dark-v2.png" alt="dashboard-dark" width="350">
+  <img src="docs/screenshots/suigate-provider-dark-v2.png" alt="dashboard-dark" width="380">
 </p>
  <p align="center">
-  <img src="docs/screenshots/suigate-models-light-v2.png" alt="dashboard-light" width="350">
+  <img src="docs/screenshots/suigate-models-light-v2.png" alt="dashboard-light" width="380">
 
-  <img src="docs/screenshots/suigate-models-dark-v2.png" alt="dashboard-dark" width="350">
+  <img src="docs/screenshots/suigate-models-dark-v2.png" alt="dashboard-dark" width="380">
 </p>
  <p align="center">
-  <img src="docs/screenshots/suigate-tenant-light-v2.png" alt="dashboard-light" width="350">
+  <img src="docs/screenshots/suigate-tenant-light-v2.png" alt="dashboard-light" width="380">
 
-  <img src="docs/screenshots/suigate-tenant-dark-v2.png" alt="dashboard-dark" width="350">
+  <img src="docs/screenshots/suigate-tenant-dark-v2.png" alt="dashboard-dark" width="380">
 </p>
  <p align="center">
-  <img src="docs/screenshots/suigate-usage-light-v2.png" alt="dashboard-light" width="350">
+  <img src="docs/screenshots/suigate-usage-light-v2.png" alt="dashboard-light" width="380">
 
-  <img src="docs/screenshots/suigate-usage-dark-v2.png" alt="dashboard-dark" width="350">
+  <img src="docs/screenshots/suigate-usage-dark-v2.png" alt="dashboard-dark" width="380">
 </p>
 
 ## 核心功能
@@ -855,3 +861,9 @@ curl http://localhost:8080/readyz
 Suigate 基于 MIT License 开源。
 
 Copyright (c) 2026 Suigate contributors.
+
+## 联系方式
+
+如果你觉得这个项目对你有帮助，欢迎 Star、提交 Issue 或 PR。
+
+Email: ggfugg8@icloud.com
